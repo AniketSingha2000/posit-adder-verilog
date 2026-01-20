@@ -1,0 +1,4 @@
+Running: xsim.dir/Posit_Adder_tb_behav/xsimk.exe -simmode gui -wdb Posit_Adder_tb_behav.wdb -simrunnum 0 -socket 55940
+Design successfully loaded
+Design Loading Memory Usage: 10716 KB (Peak: 10716 KB)
+Design Loading CPU Usage: 61 ms
